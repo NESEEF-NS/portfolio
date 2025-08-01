@@ -1,0 +1,28 @@
+body{
+    border: solid 15px;
+    width: 100%;
+    background-image: url(ground.jpg);
+}
+.bosscontainer{
+ background-image: url(back.jpg);
+ height: 100%;
+ width: 100%;
+ border: solid 1px;
+}
+.About{
+    text-align: center;
+}
+#final{
+     border: solid 5px; 
+     width: 50%;
+}
+#navbar{
+    height: 50px;
+    background-image: url(ground.jpg);
+}
+.nav-link{
+    color:black;
+}
+#interest{
+    width: 50%;
+}
